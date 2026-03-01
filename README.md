@@ -1,4 +1,5 @@
-📊 **Retail Banking Risk & Customer Portfolio Analytics**
+📊 Retail Banking Risk & Customer Portfolio Analytics
+
 📌 Project Overview
 This project presents a complete end-to-end Data Analytics workflow focused on risk analytics within the banking and financial services sector. The primary objective is to understand how customer data can be leveraged to minimize the risk of financial loss while lending. By analyzing a dataset of 188 clients encompassing diverse financial metrics—such as estimated income, credit card balances, bank loans ($139.9M total), and deposits ($111.49M total)—this project builds a framework to evaluate applicant profiles. The outcome simulates a real-world scenario where a bank's management needs to make data-driven decisions on loan approvals based on customer risk weighting, engagement longevity, and demographic segmentations.
 
